@@ -1,0 +1,6 @@
+{
+  "name": "ماذا أقول؟ (What Should I Say?)",
+  "description": "An advanced AI communication assistant that helps you know exactly what to say in difficult, professional, and everyday situations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
